@@ -8,7 +8,7 @@
   <meta name="description" content="復古電話出租、復古電話留聲機、婚禮留言電話(audio guestbook)。賓客拿起話筒留下祝福，影片即時上傳雲端，活動當天就能觀看與下載——不用等寄還機器。NT$4,800 起，可升級 AI 即時對話。">
   <meta property="og:title" content="復古電話出租 · 賓客留言即時上雲">
   <meta property="og:description" content="別人活動後才給檔案，我們當天就看得到。">
-  <meta property="og:image" content="https://guestars.tw/images/phone-retro@2x.jpg">
+  <meta property="og:image" content="https://guestars.tw/images/phone-case/machine.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +33,38 @@
       display: block;
       border-radius: var(--radius);
       box-shadow: var(--shadow-strong);
+    }
+    .hero-media video {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-strong);
+      background: #2a211b;
+    }
+    .case-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 36px;
+    }
+    .case-grid figure { margin: 0; }
+    .case-grid img, .case-grid video {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+      background: #2a211b;
+    }
+    .case-grid figcaption {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+      text-align: center;
+    }
+    @media (max-width: 900px) {
+      .case-grid { grid-template-columns: repeat(2, 1fr); }
     }
     .hero-media figcaption {
       margin-top: 14px;
@@ -185,6 +217,7 @@
         ]
       },
       "image": [
+        "https://guestars.tw/images/phone-case/machine.jpg",
         "https://guestars.tw/images/phone-retro@2x.jpg"
       ]
     },
@@ -309,20 +342,57 @@
             </div>
           </div>
           <figure class="hero-media">
+            <video autoplay muted loop playsinline preload="auto"
+              poster="/videos/phone/hero-real.jpg"
+              width="720" height="1280"
+              aria-label="真實婚禮現場：賓客拿起復古電話留下祝福">
+              <source src="/videos/phone/hero-real.mp4" type="video/mp4">
+            </video>
+            <figcaption>真實婚禮現場實拍（台北萬豪酒店）。機身中央的螢幕是我們自己改裝加上的。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 真實案例 -->
+    <section class="tight">
+      <div class="container">
+        <div class="section-header text-center">
+          <p class="eyebrow">Real Wedding</p>
+          <h2>真實婚禮現場</h2>
+          <p class="lead">2026 年 11 月・台北萬豪酒店 36F 婚宴實拍</p>
+        </div>
+        <div class="case-grid">
+          <figure>
             <picture>
-              <source
-                type="image/webp"
-                srcset="/images/phone-retro.webp 560w, /images/phone-retro@2x.webp 701w"
-                sizes="(max-width: 900px) 100vw, 420px">
-              <img
-                src="/images/phone-retro.jpg"
-                srcset="/images/phone-retro.jpg 560w, /images/phone-retro@2x.jpg 701w"
-                sizes="(max-width: 900px) 100vw, 420px"
-                width="560" height="827"
-                alt="婚禮現場的互動電話：白色復古轉盤式電話機，機身中央嵌有螢幕，話筒可拿起錄下祝福影片，旁邊是婚禮迎賓牌與花藝布置"
-                loading="eager" fetchpriority="high" decoding="async">
+              <source type="image/webp" srcset="/images/phone-case/machine.webp">
+              <img src="/images/phone-case/machine.jpg" width="720" height="900" loading="lazy" decoding="async"
+                alt="婚禮迎賓區的復古電話，旁邊擺著粉色玫瑰與花藝">
             </picture>
-            <figcaption>實機照。機身中央的螢幕是我們自己改裝加上的。</figcaption>
+            <figcaption>迎賓區一擺就是亮點</figcaption>
+          </figure>
+          <figure>
+            <video autoplay muted loop playsinline preload="metadata" poster="/videos/phone/case-guests.jpg"
+              aria-label="賓客拿起話筒錄下祝福">
+              <source src="/videos/phone/case-guests.mp4" type="video/mp4">
+            </video>
+            <figcaption>賓客自己拿起話筒，不用人教</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="/images/phone-case/sign.webp">
+              <img src="/images/phone-case/sign.jpg" width="720" height="900" loading="lazy" decoding="async"
+                alt="時光留言機使用說明桌卡：拿起話筒、錄製祝福、掛上電話">
+            </picture>
+            <figcaption>附桌卡說明，三步驟就會用</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="/images/phone-case/night.webp">
+              <img src="/images/phone-case/night.jpg" width="720" height="900" loading="lazy" decoding="async"
+                alt="從萬豪酒店 36 樓宴會廳望出去的台北夜景">
+            </picture>
+            <figcaption>萬豪 36F 宴會廳</figcaption>
           </figure>
         </div>
       </div>
