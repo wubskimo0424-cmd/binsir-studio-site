@@ -34,6 +34,8 @@ drinkcam（多機直播導播）、互動電話（賓客留言即時上雲）、
 - AI 自動檢查照片是否適合播出（可關閉），婚後可一鍵下載全部照片與祝福
 - 單場方案：最多 500 張照片，照片保留到活動後 30 天；冬季早鳥 NT$990
 - 數位服務，付款後立即開通，管理連結寄到 Email
+- 免費試玩：不用付款即可開一場試玩版（10 張），滿意再升級正式版，QR 不變
+- 免費試玩 https://guestars.app/photowall/buy#trial
 - 購買 https://guestars.app/photowall/buy
 
 ### drinkcam — 多機直播導播系統
