@@ -66,6 +66,9 @@
     @media (max-width: 1100px) {
       .product-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
     }
+    .card-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
+    .card-links .card-link { margin-top: 0; }
+    .card-link-secondary { color: var(--text-secondary); text-decoration: underline; text-underline-offset: 3px; font-weight: 400; }
   </style>
 
   <script type="application/ld+json">
@@ -190,8 +193,11 @@
             <h3>婚禮照片牆</h3>
             <p class="tagline">掃 QR 上傳，大螢幕即時輪播</p>
             <p class="desc">賓客用手機掃 QR 上傳照片、留一句祝福，大螢幕<strong>即時輪播</strong>。不用裝 App、不用租機器，新人一支手機就能管理；AI 先擋掉不適合播出的照片，婚後一鍵下載全部照片和祝福。</p>
-            <p class="price">NT$990 / 場（冬季早鳥）</p>
-            <a href="https://guestars.app/photowall/buy" class="card-link">開通照片牆 →</a>
+            <p class="price">免費試玩 · 正式版 NT$990 / 場（冬季早鳥）</p>
+            <div class="card-links">
+              <a href="https://guestars.app/photowall/buy#trial" class="card-link">免費試玩 →</a>
+              <a href="https://guestars.app/photowall/buy" class="card-link card-link-secondary">直接購買</a>
+            </div>
           </article>
 
           <article class="product-card">
